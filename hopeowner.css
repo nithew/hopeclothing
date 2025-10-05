@@ -1,0 +1,36 @@
+html.body{
+    overflow-x: hidden;
+}
+*{
+    box-sizing: border-box;
+    max-width: 100%;
+}
+.login{
+    margin-top: 20%;
+    height: max-content;
+    width: 90%;
+    border: #243447 solid 2px;
+    border-radius: 10px;
+    color:#e2e2d2;
+    background-color: #243447;
+}
+.loginhead{
+    margin-top: -10px;
+    font-family: sans-serif;
+}
+.inputs{
+    border-radius: 5px;
+    font-size: 80%;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    width: 80%;
+}
+.labels{
+    margin-left: -60%;
+    font-family: 'Courier New', Courier, monospace;
+}
+.div3{
+    background-color: #243447;
+    width: 350px;
+    height: 50%;
+    border-radius:10px;
+}
